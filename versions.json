@@ -5,12 +5,12 @@
     "devices": "手机 · 平板 · 电视盒子",
     "versions": [
       {
-        "version": "1.1.4",
-        "date": "2026-10-29",
+        "version": "1.2.0",
+        "date": "2026-11-30",
         "notes": "无",
         "files": [
-          { "label": "64 位（大多数手机）", "url": "https://wwbhi.lanzoub.com/i2gBC4dvmsze" },
-          { "label": "32 位（老电视盒子）", "url": "https://wwbhi.lanzoub.com/iQ39n4dvmrdg" }
+          { "label": "64 位（大多数手机）", "url": "https://pan.quark.cn/s/23c4b908e3a6" },
+          { "label": "32 位（老电视盒子）", "url": "https://pan.quark.cn/s/23c4b908e3a6" }
         ]
       }
     ]
@@ -20,11 +20,11 @@
     "devices": "iPhone · iPad",
     "versions": [
       {
-        "version": "1.0.7",
-        "date": "2026-10-14",
+        "version": "1.2.0",
+        "date": "2026-11-30",
         "notes": "需要自签安装",
         "files": [
-          { "label": "IPA 安装包", "url": "https://wwbhi.lanzoub.com/iWReg4e0p0ze" }
+          { "label": "IPA 安装包", "url": "https://pan.quark.cn/s/23c4b908e3a6" }
         ]
       }
     ]
